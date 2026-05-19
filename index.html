@@ -393,7 +393,7 @@ h3 { font-size: var(--h3-size); }
     align-items: center;
     justify-content: center;
     min-height: clamp(180px, 38vh, 360px);
-    max-height: min(48vh, 420px);
+    max-height: min(58vh, 540px);
     position: relative;
     overflow: hidden;
     color: var(--ink-mute);
@@ -401,9 +401,10 @@ h3 { font-size: var(--h3-size); }
     text-align: center;
 }
 .screenshot img {
-    max-width: 100%;
-    max-height: 100%;
+    width: 100%;
+    height: 100%;
     object-fit: contain;
+    object-position: center;
     display: block;
 }
 .screenshot .placeholder-icon {
@@ -442,8 +443,11 @@ h3 { font-size: var(--h3-size); }
 .screenshot.has-image {
     border-style: solid;
     border-color: var(--rule);
+    border-width: 1px;
     padding: 0;
     background: var(--bg-cream);
+    min-height: 0;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04), 0 8px 24px -12px rgba(0, 0, 0, 0.08);
 }
 .screenshot.has-image .placeholder-icon,
 .screenshot.has-image .placeholder-label,
@@ -452,9 +456,9 @@ h3 { font-size: var(--h3-size); }
 /* === SPLIT layout: text + screenshot === */
 .split-layout {
     display: grid;
-    grid-template-columns: 1fr 1.4fr;
+    grid-template-columns: 1fr 1.5fr;
     gap: clamp(1rem, 2.5vw, 2.5rem);
-    align-items: stretch;
+    align-items: center;
     margin-top: clamp(1rem, 2.5vh, 1.75rem);
     min-height: 0;
 }
@@ -1165,7 +1169,7 @@ body.edit-mode .edit-hint { display: block; }
     <div class="slide-content">
         <div class="kicker">Il prodotto</div>
         <h2 class="content-heading serif" contenteditable="true">Panoramica della pratica: tutto in un colpo d'occhio.</h2>
-        <div class="screenshot" style="min-height: clamp(280px, 56vh, 480px); max-height: 60vh;">
+        <div class="screenshot" style="min-height: clamp(320px, 62vh, 560px); max-height: 68vh;">
                 <img src="./catone_screenshots/panoramica.png" alt="Panoramica pratica" onload="this.parentNode.classList.add('has-image')" onerror="this.remove()">
                             <div class="placeholder-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9" rx="1"/><rect x="14" y="3" width="7" height="5" rx="1"/><rect x="14" y="12" width="7" height="9" rx="1"/><rect x="3" y="16" width="7" height="5" rx="1"/></svg></div>
             <div class="placeholder-label">Screenshot della nuova Panoramica pratica</div>
